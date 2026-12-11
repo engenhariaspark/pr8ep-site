@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="800" height="800">
+  <defs><linearGradient id="g1" gradientUnits="userSpaceOnUse" x1="60" y1="60" x2="340" y2="340"><stop offset="0" stop-color="#ffae00"/><stop offset="1" stop-color="#ff6a1f"/></linearGradient>
+    <path id="anel" d="M200 200 m-160 0 a160 160 0 1 1 320 0 a160 160 0 1 1 -320 0"/>
+  </defs>
+  <circle cx="200" cy="200" r="194" fill="#15181c"/>
+  <circle cx="200" cy="200" r="188" fill="none" stroke="url(#g1)" stroke-width="6"/>
+  <circle cx="200" cy="200" r="134" fill="none" stroke="url(#g1)" stroke-width="2.5"/>
+  <text font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="700" fill="#ffae00" letter-spacing="2">
+    <textPath href="#anel" textLength="990" lengthAdjust="spacing">★ DX STATION ★ BACABAL · MARANHÃO · BRASIL ★ GI75 · CQ 11 · ITU 13 </textPath>
+  </text>
+  <!-- Yagi -->
+  <g stroke="url(#g1)" stroke-width="5" stroke-linecap="round" fill="none">
+    <line x1="160" y1="118" x2="240" y2="118"/>
+    <line x1="168" y1="102" x2="168" y2="134"/><line x1="188" y1="105" x2="188" y2="131"/>
+    <line x1="208" y1="107" x2="208" y2="129"/><line x1="228" y1="109" x2="228" y2="127"/>
+    <line x1="200" y1="118" x2="200" y2="146"/>
+    <path d="M252 106 Q258 118 252 130"/><path d="M264 98 Q274 118 264 138" opacity=".6"/>
+  </g>
+  <text x="200" y="228" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="76" font-weight="800" fill="#fff" textLength="236" lengthAdjust="spacingAndGlyphs">PR8EP</text>
+  <line x1="120" y1="248" x2="280" y2="248" stroke="#ffae00" stroke-width="2" opacity=".5"/>
+  <g transform="translate(57.5 262)"><rect x="0" y="0" width="5" height="5" rx="2.5" fill="#ffae00"/><rect x="10" y="0" width="15" height="5" rx="2.5" fill="#ffae00"/><rect x="30" y="0" width="15" height="5" rx="2.5" fill="#ffae00"/><rect x="50" y="0" width="5" height="5" rx="2.5" fill="#ffae00"/><rect x="70" y="0" width="5" height="5" rx="2.5" fill="#ffae00"/><rect x="80" y="0" width="15" height="5" rx="2.5" fill="#ffae00"/><rect x="100" y="0" width="5" height="5" rx="2.5" fill="#ffae00"/><rect x="120" y="0" width="15" height="5" rx="2.5" fill="#ffae00"/><rect x="140" y="0" width="15" height="5" rx="2.5" fill="#ffae00"/><rect x="160" y="0" width="15" height="5" rx="2.5" fill="#ffae00"/><rect x="180" y="0" width="5" height="5" rx="2.5" fill="#ffae00"/><rect x="190" y="0" width="5" height="5" rx="2.5" fill="#ffae00"/><rect x="210" y="0" width="5" height="5" rx="2.5" fill="#ffae00"/><rect x="230" y="0" width="5" height="5" rx="2.5" fill="#ffae00"/><rect x="240" y="0" width="15" height="5" rx="2.5" fill="#ffae00"/><rect x="260" y="0" width="15" height="5" rx="2.5" fill="#ffae00"/><rect x="280" y="0" width="5" height="5" rx="2.5" fill="#ffae00"/></g>
+  <text x="200" y="300" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="4" fill="#9aa5b1">DXCC · 60.033</text>
+</svg>
