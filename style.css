@@ -218,6 +218,11 @@ h4 { margin: 0 0 6px; color: var(--destaque); font-size: 14px; text-transform: u
 /* ZuluLog */
 .zulu { display: flex; gap: 16px; align-items: flex-start; }
 .zulu-icone { width: 80px; height: 80px; flex: none; border-radius: 18px; }
+.zulu-br { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; color: #00692a; }
+.zulu-br img { border-radius: 2px; box-shadow: 0 0 0 1px rgba(255,255,255,.15); }
+.zulu-br strong { color: inherit; }
+@media (prefers-color-scheme: dark) { .zulu-br { color: #ffdf00; } }
+.zulu-br .en { color: var(--suave); }
 .zulu-en { color: var(--suave); font-style: italic; }
 .zulu-tela { display: block; width: 100%; border-radius: 10px; border: 1px solid var(--linha); margin: 10px 0 14px; box-shadow: 0 6px 24px rgba(0,0,0,.25); }
 .zulu-recursos li { font-size: 13px; }
