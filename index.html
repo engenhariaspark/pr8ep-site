@@ -3,229 +3,205 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PR8EP — Estação de Radioamador</title>
+<title>PR8EP — Estação de Radioamador · Bacabal, Brasil</title>
 <meta name="description" content="PR8EP — Edimilson Pereira de Lucena, radioamador classe A em Bacabal, Maranhão, autor do ZuluLog (log de radioamador grátis). Estação HF DX, contest, SSB e modos digitais. QSL via LoTW.">
-<meta name="theme-color" content="#15181c">
+<meta name="theme-color" content="#0f1720">
 <link rel="icon" type="image/svg+xml" href="img/logo-emblema.svg">
 <link rel="apple-touch-icon" href="img/emblema-pr8ep.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header class="topo">
-  <div class="topo-linha">
-    <span>HF DX STATION · <span id="utc">UTC --:--</span></span>
-    <span>BACABAL · MA · BRASIL</span>
-  </div>
-  <div class="topo-meio">
-    <img class="topo-emblema" src="img/logo-emblema.svg" alt="Emblema PR8EP DX Station" width="170" height="170">
-    <div>
-      <h1 class="indicativo">PR8EP<img src="img/bandeira-br.svg" alt="Brasil" width="54" height="38"></h1>
-      <p class="operador">Edimilson Pereira de Lucena <small>“Luc”</small></p>
-      <div class="pilulas">
-        <span>GRID GI75</span><span>CQ 11</span><span>ITU 13</span><span>CLASSE A</span><span class="c">QSL LoTW</span><span class="c">SSB · FT8 · FT4 · RTTY · PSK31 · DX · CONTEST</span>
-      </div>
-      <p class="morse" title="PR8EP em código Morse">.--. .-. ---.. . .--.</p>
-    </div>
-  </div>
-  <div class="topo-cartoes">
-    <div><span>ARRL</span><b>DXCC</b> nº 60.033</div>
-    <div><span>IARU</span><b>WAC</b> Worked All Continents</div>
-    <div><span>MEMBRO</span><b>ADXG</b> desde 2012</div>
-    <a href="#zululog"><span>AUTOR</span><b>ZuluLog</b> log grátis</a>
+<header class="barra">
+  <div class="barra-dentro">
+    <a class="marca" href="#topo"><img src="img/logo-emblema.svg" alt="" width="40" height="40"><span>PR8EP<small>Bacabal · Brasil</small></span></a>
+    <nav class="menu" aria-label="Seções">
+      <a href="#estacao">Estação</a>
+      <a href="#zululog">ZuluLog</a>
+      <a href="#diplomas">Diplomas</a>
+      <a href="#qsl">QSL</a>
+      <a href="#log">Log</a>
+      <a href="#sobre">Sobre</a>
+    </nav>
+    <a class="botao botao-pequeno" href="https://github.com/engenhariaspark/zululog/releases/latest/download/ZuluLog-setup.exe">Baixar ZuluLog</a>
   </div>
 </header>
 
-<nav class="menu" aria-label="Seções">
-  <a href="#zululog">ZuluLog</a>
-  <a href="#apresentacao">Apresentação</a>
-  <a href="#estacao">Estação</a>
-  <a href="#bandas">Bandas e modos</a>
-  <a href="#localizacao">Localização</a>
-  <a href="#qsl">QSL</a>
-  <a href="#log">Log</a>
-  <a href="#links">Links</a>
-  <a href="#propagacao">Propagação</a>
-</nav>
+<section class="hero" id="topo">
+  <div class="hero-dentro">
+    <p class="hero-sobre">Estação de radioamador · HF DX &amp; Contest</p>
+    <h1>PR8EP</h1>
+    <p class="hero-nome">Edimilson Pereira de Lucena <span>· Bacabal, Maranhão, Brasil</span></p>
+    <p class="hero-texto">Radioamador classe A, mais de 30 anos em telecomunicações. No ar em SSB, FT8, FT4, RTTY e PSK31 — e autor do ZuluLog, log de radioamador brasileiro e grátis.</p>
+    <div class="hero-botoes">
+      <a class="botao" href="https://clublog.org/logsearch/PR8EP" target="_blank" rel="noopener">Procurar meu QSO</a>
+      <a class="botao botao-vazado" href="#estacao">Conhecer a estação</a>
+    </div>
+    <img class="hero-emblema" src="img/logo-emblema.svg" alt="" width="360" height="360">
+  </div>
+  <dl class="faixa">
+    <div><dt>Locator</dt><dd>GI75</dd></div>
+    <div><dt>Zona CQ</dt><dd>11</dd></div>
+    <div><dt>Zona ITU</dt><dd>13</dd></div>
+    <div><dt>DXCC</dt><dd>#60.033</dd></div>
+    <div><dt>QSL</dt><dd>LoTW</dd></div>
+    <div><dt>Hora</dt><dd id="utc">--:-- UTC</dd></div>
+  </dl>
+</section>
 
 <main>
 
-  <!-- CARTÃO DA ESTAÇÃO -->
-  <section class="cartao" aria-label="Dados da estação">
-    <dl>
-      <div><dt>Operador</dt><dd>Edimilson P. de Lucena</dd></div>
-      <div><dt>QTH</dt><dd>Bacabal, Maranhão — Brasil</dd></div>
-      <div><dt>Locator</dt><dd>GI75 · CQ 11 · ITU 13 · SA</dd></div>
-      <div><dt>Licença</dt><dd>Classe A — ANATEL</dd></div>
-      <div><dt>QSL</dt><dd>Só LoTW — sem cartão em papel</dd></div>
+  <!-- ESTAÇÃO -->
+  <section id="estacao" class="secao">
+    <div class="cabeca">
+      <p class="rotulo">A estação</p>
+      <h2>Equipamento e antenas</h2>
+      <p>Torre autoportante de 24 m com Yagi monobanda para 40 m e vertical multibanda. Estação sempre em evolução, com projetos homebrew.</p>
+    </div>
+    <dl class="equip">
+      <div><dt>Transceptor principal</dt><dd>Yaesu FT-710 AESS</dd></div>
+      <div><dt>Transceptor secundário</dt><dd>Yaesu FT-897D</dd></div>
+      <div><dt>Amplificador linear</dt><dd>Zamin ABL-1200</dd></div>
+      <div><dt>Microfone</dt><dd>Yaesu M-70</dd></div>
+      <div><dt>Torre</dt><dd>24 m autoportante</dd></div>
+      <div><dt>Antena de 40 m</dt><dd>Yagi monobanda PP5UA</dd></div>
+      <div><dt>Antena multibanda</dt><dd>Comet CHA-422 vertical</dd></div>
+      <div><dt>Log</dt><dd>ZuluLog</dd></div>
+      <div><dt>Modos digitais e CAT</dt><dd>WSJT-X + Hamlib</dd></div>
     </dl>
+    <ul class="etiquetas">
+      <li>SSB</li><li>FT8</li><li>FT4</li><li>RTTY</li><li>PSK31</li><li>HF DX</li><li>Contest</li>
+    </ul>
   </section>
 
-  <!-- 01 ZULULOG -->
-  <section id="zululog">
-    <h2><span>01</span> ZuluLog — log de radioamador grátis</h2>
+  <!-- ZULULOG -->
+  <section id="zululog" class="secao secao-escura">
     <div class="zulu">
-      <img class="zulu-icone" src="img/zululog-icone.png" alt="Ícone do ZuluLog" width="96" height="96">
       <div>
-        <p>Escrevi o <strong>ZuluLog</strong>, um log de radioamador rápido e moderno para Windows, e distribuo <strong>de graça</strong> para a comunidade (código aberto, GPL). É o log principal desta estação.</p>
-        <p class="zulu-br"><img src="img/bandeira-br.svg" alt="Bandeira do Brasil" width="27" height="19"> <span><strong>Sistema brasileiro</strong>, feito no Brasil</span> <span class="en" lang="en">· Made in Brazil</span></p>
-        <p class="zulu-en" lang="en">ZuluLog is a free, open-source, lightweight logger for Windows, written by PR8EP. Available in English, Português and Español.</p>
+        <p class="rotulo">Software do PR8EP</p>
+        <h2><img src="img/zululog-icone.png" alt="" width="48" height="48"> ZuluLog</h2>
+        <p class="zulu-chamada">Log de radioamador rápido e moderno para Windows. <strong>Grátis</strong> e de código aberto (GPL). É o log principal desta estação.</p>
+        <p class="zulu-br"><img src="img/bandeira-br.svg" alt="" width="24" height="17"> Sistema brasileiro, feito no Brasil <span lang="en">· Made in Brazil · English, Português, Español</span></p>
+        <ul class="zulu-lista">
+          <li>CAT: Yaesu, Icom, Kenwood, Elecraft, Hamlib</li>
+          <li>FT8/FT4 do WSJT-X e JTDX gravados sozinhos</li>
+          <li>DX Cluster com spots coloridos</li>
+          <li>LoTW, eQSL, Club Log e QRZ</li>
+          <li>DXCC, WAZ, WAS, WAC, WPX, IOTA</li>
+          <li>Mapa com linha cinza e rotor</li>
+        </ul>
+        <div class="hero-botoes">
+          <a class="botao" href="https://github.com/engenhariaspark/zululog/releases/latest/download/ZuluLog-setup.exe">Baixar para Windows</a>
+          <a class="botao botao-vazado" href="https://github.com/engenhariaspark/zululog" target="_blank" rel="noopener">Ver no GitHub</a>
+        </div>
+        <p class="nota">Se o Windows mostrar “O Windows protegeu o computador”, clique em <strong>Mais informações → Executar assim mesmo</strong>. · <a href="https://github.com/engenhariaspark/zululog/releases" target="_blank" rel="noopener">Novidades</a></p>
       </div>
+      <a class="zulu-tela" href="https://github.com/engenhariaspark/zululog" target="_blank" rel="noopener"><img src="img/zululog-tela.jpg" alt="Tela principal do ZuluLog" width="1280" height="675" loading="lazy"></a>
     </div>
-    <a href="https://github.com/engenhariaspark/zululog" target="_blank" rel="noopener"><img class="zulu-tela" src="img/zululog-tela.jpg" alt="Tela principal do ZuluLog" width="1280" height="675" loading="lazy"></a>
-    <ul class="chips zulu-recursos">
-      <li>CAT: Yaesu, Icom, Kenwood, Elecraft, Hamlib</li><li>FT8/FT4 do WSJT-X e JTDX gravados sozinhos</li>
-      <li>DX Cluster com spots coloridos</li><li>LoTW, eQSL, Club Log e QRZ</li>
-      <li>DXCC, WAZ, WAS, WAC, WPX, IOTA</li><li>Mapa com linha cinza e rotor</li>
-      <li>Consulta QRZ / HamQTH, ADIF</li><li>Backup automático diário</li>
-    </ul>
-    <p class="zulu-baixar"><a class="botao grande" href="https://github.com/engenhariaspark/zululog/releases/latest/download/ZuluLog-setup.exe">⬇ Baixar o ZuluLog para Windows (grátis)</a></p>
-    <p class="fonte">O Windows pode mostrar “O Windows protegeu o computador” porque o instalador é novo: clique em <strong>Mais informações → Executar assim mesmo</strong>. · <a href="https://github.com/engenhariaspark/zululog/releases" target="_blank" rel="noopener">Novidades</a> · <a href="https://github.com/engenhariaspark/zululog" target="_blank" rel="noopener">Código no GitHub</a></p>
   </section>
 
-  <!-- 02 APRESENTAÇÃO -->
-  <section id="apresentacao">
-    <h2><span>02</span> Apresentação</h2>
-    <div class="duas-colunas">
+  <!-- DIPLOMAS -->
+  <section id="diplomas" class="secao">
+    <div class="cabeca">
+      <p class="rotulo">Diplomas e grupos</p>
+      <h2>Reconhecimentos</h2>
+    </div>
+    <div class="diplomas">
+      <a class="diploma-foto" href="img/dxcc-certificado.jpg" target="_blank"><img src="img/dxcc-certificado.jpg" alt="Certificado ARRL DX Century Club do PR8EP" width="1169" height="919" loading="lazy"></a>
+      <div class="selos">
+        <div><b>ARRL DXCC</b><span>DX Century Club · certificado nº 60.033 (2014)</span></div>
+        <div><b>IARU WAC</b><span>Worked All Continents</span></div>
+        <div><b>ADXG</b><span>Araucária DX Group · membro desde 2012</span></div>
+        <div><b>European PSK Club</b><span>Diplomas de modos digitais</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QSL E LOG -->
+  <section id="qsl" class="secao">
+    <div class="duas">
+      <div class="caixa">
+        <p class="rotulo">QSL</p>
+        <h3>Somente LoTW</h3>
+        <p>Todos os QSOs são enviados com regularidade ao <strong>ARRL Logbook of The World</strong>. Sem cartão QSL em papel — nem bureau, nem direto.</p>
+        <a class="link-seta" href="https://lotw.arrl.org/" target="_blank" rel="noopener">Abrir o LoTW</a>
+      </div>
+      <div class="caixa">
+        <p class="rotulo">Localização</p>
+        <h3>Bacabal, Maranhão</h3>
+        <p>Nordeste do Brasil, quadrado <strong>GI75</strong> (4°–5° S, 44°–46° W). Zona CQ 11, ITU 13, América do Sul.</p>
+        <a class="link-seta" href="https://www.openstreetmap.org/?mlat=-4.5&amp;mlon=-45&amp;zoom=8" target="_blank" rel="noopener">Ver no mapa</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="log" class="secao">
+    <div class="cabeca">
+      <p class="rotulo">Log</p>
+      <h2>Últimos contatos e propagação</h2>
+    </div>
+    <div class="duas">
+      <div class="caixa caixa-iframe">
+        <iframe src="https://clublog.org/last10_iframe.php?call=PR8EP" title="Últimos QSOs do PR8EP no Club Log" width="580" height="300" loading="lazy"></iframe>
+        <div class="links-linha">
+          <a class="link-seta" href="https://clublog.org/logsearch/PR8EP" target="_blank" rel="noopener">Procurar seu QSO</a>
+          <a class="link-seta" href="https://pskreporter.info/pskmap.html?callsign=PR8EP" target="_blank" rel="noopener">PSK Reporter</a>
+        </div>
+      </div>
+      <div class="caixa caixa-solar">
+        <a href="https://www.hamqsl.com/solar.html" target="_blank" rel="noopener"><img src="https://www.hamqsl.com/solar101vhf.php" alt="Condições solares e de propagação, por N0NBH (hamqsl.com)" loading="lazy" width="460" height="200"></a>
+        <p class="nota">Dados solares por N0NBH — hamqsl.com</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre" class="secao">
+    <div class="sobre">
+      <figure class="sobre-foto"><img src="img/luc.jpg" alt="Edimilson, PR8EP, no shack" width="720" height="960" loading="lazy"></figure>
       <div>
-        <p>Obrigado pela visita. Sou <strong>Edimilson Pereira de Lucena</strong>, indicativo <strong>PR8EP</strong>, radioamador brasileiro <strong>classe A</strong> em <strong>Bacabal, Maranhão</strong>.</p>
-        <p>São mais de <strong>30 anos em telecomunicações e tecnologia</strong>. Meus interesses passam por redes de computadores, radiocomunicação, engenharia e experimentação em RF. O radioamadorismo é uma paixão de vida inteira: o lugar onde a curiosidade técnica encontra a amizade pelo mundo.</p>
-        <p>Sou CEO da <strong>Maralink Telecomunicações</strong>, provedor de internet com foco em redes de fibra óptica, roteamento BGP, infraestrutura de provedor e segurança, e CEO da <strong>Spark Engenharia e Sistemas</strong>, empresa de tecnologia e engenharia.</p>
-        <p>No ar, gosto de <strong>DX, contest e SSB</strong>, e também de FT8, FT4, RTTY e PSK31. Fora do ar, meus assuntos preferidos são projeto de antenas, propagação, experimentação em RF e <strong>projetos homebrew</strong>.</p>
-      </div>
-      <figure class="foto-op"><img src="img/luc.jpg" alt="Edimilson, PR8EP, no shack" width="720" height="960" loading="lazy"></figure>
-    </div>
-
-    <h3>Formação</h3>
-    <div class="grade-3">
-      <div class="bloco">
-        <h4>Superior</h4>
-        <ul><li>Engenharia de Software</li><li>Redes de Computadores</li><li>Internet das Coisas (IoT)</li><li>MBA em Telecomunicações</li><li>Pós-graduação em Engenharia de Energias Renováveis</li><li>Pós-graduação em Engenharia Elétrica</li></ul>
-      </div>
-      <div class="bloco">
-        <h4>Cursando</h4>
-        <ul><li>Engenharia Elétrica</li><li>Engenharia de Computação</li></ul>
-      </div>
-      <div class="bloco">
-        <h4>Técnico</h4>
-        <ul><li>Técnico em Telecomunicações</li><li>Técnico em Eletrotécnica</li><li>Técnico em Segurança do Trabalho</li><li>Registro no CREA e no CFT</li></ul>
+        <p class="rotulo">O operador</p>
+        <h2>Edimilson Pereira de Lucena</h2>
+        <p>Obrigado pela visita. Sou o <strong>PR8EP</strong>, radioamador brasileiro <strong>classe A</strong> em Bacabal, Maranhão. São mais de 30 anos em telecomunicações e tecnologia; o radioamadorismo é uma paixão de vida inteira, onde a curiosidade técnica encontra a amizade pelo mundo.</p>
+        <p>Sou CEO da <strong>Maralink Telecomunicações</strong>, provedor de internet com redes de fibra óptica e roteamento BGP, e da <strong>Spark Engenharia e Sistemas</strong>. No ar gosto de DX, contest e SSB; fora do ar, de antenas, propagação e projetos homebrew.</p>
+        <div class="formacao">
+          <div><h4>Superior</h4><ul><li>Engenharia de Software</li><li>Redes de Computadores</li><li>Internet das Coisas (IoT)</li><li>MBA em Telecomunicações</li><li>Pós-graduação em Engenharia de Energias Renováveis</li><li>Pós-graduação em Engenharia Elétrica</li></ul></div>
+          <div><h4>Cursando</h4><ul><li>Engenharia Elétrica</li><li>Engenharia de Computação</li></ul></div>
+          <div><h4>Técnico</h4><ul><li>Técnico em Telecomunicações</li><li>Técnico em Eletrotécnica</li><li>Técnico em Segurança do Trabalho</li><li>Registro no CREA e no CFT</li></ul></div>
+        </div>
       </div>
     </div>
-  </section>
-
-  <!-- 03 ESTAÇÃO -->
-  <section id="estacao">
-    <h2><span>03</span> Estação e antenas</h2>
-    <p class="intro">A estação está sempre evoluindo: equipamento novo, melhorias nas antenas e projetos homebrew.</p>
-    <table class="equip">
-      <tbody>
-        <tr><th>Transceptor principal</th><td>Yaesu FT-710 AESS</td></tr>
-        <tr><th>Transceptor secundário</th><td>Yaesu FT-897D</td></tr>
-        <tr><th>Amplificador linear</th><td>Zamin ABL-1200</td></tr>
-        <tr><th>Microfone</th><td>Yaesu M-70</td></tr>
-        <tr><th>Torre</th><td>24 m autoportante</td></tr>
-        <tr><th>Antena de 40 m</th><td>Yagi monobanda PP5UA</td></tr>
-        <tr><th>Antena multibanda</th><td>Comet CHA-422 vertical</td></tr>
-        <tr><th>Log</th><td>ZuluLog (feito pelo PR8EP)</td></tr>
-        <tr><th>Modos digitais e CAT</th><td>WSJT-X + Hamlib</td></tr>
-      </tbody>
-    </table>
-  </section>
-
-  <!-- 04 BANDAS E MODOS -->
-  <section id="bandas">
-    <h2><span>04</span> Bandas e modos</h2>
-    <h3>Modos</h3>
-    <ul class="chips">
-      <li>SSB</li><li>FT8</li><li>FT4</li><li>RTTY</li><li>PSK31</li>
-    </ul>
-    <h3>Atividades</h3>
-    <ul class="chips">
-      <li>HF DX</li><li>Contest</li><li>Bate-papo em SSB</li>
-    </ul>
-    <h3>Bandas</h3>
-    <ul class="chips">
-      <li>40 m <small>(Yagi PP5UA)</small></li><li>HF multibanda <small>(Comet CHA-422)</small></li>
-    </ul>
-    <p>Trabalhar estações distantes e acompanhar a propagação estão entre as partes mais gratificantes do hobby. Sempre fico feliz em trocar conhecimento prático com outros colegas.</p>
-  </section>
-
-  <!-- 05 LOCALIZAÇÃO -->
-  <section id="localizacao">
-    <h2><span>05</span> Localização</h2>
-    <div class="grade-4">
-      <div class="dado"><b>GI75</b><span>Grid locator</span></div>
-      <div class="dado"><b>11</b><span>Zona CQ</span></div>
-      <div class="dado"><b>13</b><span>Zona ITU</span></div>
-      <div class="dado"><b>SA</b><span>Continente</span></div>
-    </div>
-    <p>Bacabal, Maranhão — nordeste do Brasil. O quadrado GI75 vai de 4° a 5° S e de 44° a 46° W.</p>
-    <p><a class="botao" href="https://www.openstreetmap.org/?mlat=-4.5&amp;mlon=-45&amp;zoom=8" target="_blank" rel="noopener">Ver o quadrado GI75 no mapa</a></p>
-  </section>
-
-  <!-- 06 QSL -->
-  <section id="qsl">
-    <h2><span>06</span> QSL</h2>
-    <div class="qsl-caixa">
-      <div class="qsl-selo">QSL VIA<br><b>LoTW</b></div>
-      <div>
-        <p>Todos os QSOs são enviados com regularidade ao <strong>ARRL Logbook of The World</strong>.</p>
-        <p><strong>Sem cartão QSL em papel</strong> — nem bureau, nem direto. Pedidos em papel não serão respondidos.</p>
-        <p><a class="botao" href="https://lotw.arrl.org/" target="_blank" rel="noopener">Abrir o LoTW</a></p>
-      </div>
-    </div>
-  </section>
-
-  <!-- 07 LOG -->
-  <section id="log">
-    <h2><span>07</span> Log e contatos</h2>
-    <p>O log da estação é feito no <strong>ZuluLog</strong> e enviado ao Club Log, ao LoTW e ao QRZ. Últimos contatos no Club Log:</p>
-    <div class="clublog"><iframe src="https://clublog.org/last10_iframe.php?call=PR8EP" title="Últimos QSOs do PR8EP no Club Log" width="580" height="300" loading="lazy"></iframe></div>
-    <p><a class="botao" href="https://clublog.org/logsearch/PR8EP" target="_blank" rel="noopener">Procurar o seu QSO no log do PR8EP (Club Log)</a></p>
-    <p><a class="botao" href="https://pskreporter.info/pskmap.html?callsign=PR8EP" target="_blank" rel="noopener">Ver onde o PR8EP está sendo ouvido (PSK Reporter)</a></p>
-  </section>
-
-  <!-- 08 LINKS -->
-  <section id="links">
-    <h2><span>08</span> Links</h2>
-    <ul class="links">
-      <li><a href="https://www.qrz.com/db/PR8EP" target="_blank" rel="noopener"><b>QRZ.com</b><span>Página do PR8EP</span></a></li>
-      <li><a href="https://github.com/engenhariaspark/zululog" target="_blank" rel="noopener"><b>ZuluLog</b><span>Log grátis do PR8EP</span></a></li>
-      <li><a href="https://clublog.org/logsearch/PR8EP" target="_blank" rel="noopener"><b>Club Log</b><span>Busca no log do PR8EP</span></a></li>
-      <li><a href="https://lotw.arrl.org/" target="_blank" rel="noopener"><b>LoTW</b><span>ARRL Logbook of The World</span></a></li>
-      <li><a href="https://pskreporter.info/pskmap.html?callsign=PR8EP" target="_blank" rel="noopener"><b>PSK Reporter</b><span>Recepções do PR8EP</span></a></li>
-      <li><a href="https://www.hamqsl.com/solar.html" target="_blank" rel="noopener"><b>HamQSL</b><span>Propagação e dados solares</span></a></li>
-      <li><a href="https://www.engenhariaspark.com.br/" target="_blank" rel="noopener"><b>Spark Engenharia</b><span>engenhariaspark.com.br</span></a></li>
-    </ul>
-  </section>
-
-  <!-- 09 PROPAGAÇÃO -->
-  <section id="propagacao">
-    <h2><span>09</span> Propagação agora</h2>
-    <a class="solar" href="https://www.hamqsl.com/solar.html" target="_blank" rel="noopener">
-      <img src="https://www.hamqsl.com/solar101vhf.php" alt="Condições solares e de propagação, por N0NBH (hamqsl.com)" loading="lazy" width="460" height="200">
-    </a>
-    <p class="fonte">Dados solares por N0NBH — hamqsl.com</p>
   </section>
 
 </main>
 
 <footer class="rodape">
-  <img class="logo-rodape" src="img/logo-emblema.svg" alt="Emblema PR8EP DX Station" width="400" height="400">
-  <p>Obrigado pela visita — nos vemos nas bandas. Boa saúde e excelente propagação!</p>
-  <p class="setenta-tres">73 &amp; GOOD DX</p>
-  <p class="morse">DE PR8EP SK &nbsp; ...-.-</p>
-  <p>Edimilson Pereira de Lucena<br><small>Autor do <a href="#zululog">ZuluLog</a> · CEO — Maralink Telecomunicações · CEO — Spark Engenharia e Sistemas</small></p>
-  <p><a href="mailto:pr8ep@hotmail.com">pr8ep@hotmail.com</a></p>
+  <div class="rodape-dentro">
+    <div class="rodape-marca">
+      <img src="img/logo-emblema.svg" alt="Emblema PR8EP DX Station" width="72" height="72">
+      <div><b>73 &amp; good DX</b><span>Nos vemos nas bandas.</span></div>
+    </div>
+    <ul class="rodape-links">
+      <li><a href="https://www.qrz.com/db/PR8EP" target="_blank" rel="noopener">QRZ.com</a></li>
+      <li><a href="https://clublog.org/logsearch/PR8EP" target="_blank" rel="noopener">Club Log</a></li>
+      <li><a href="https://lotw.arrl.org/" target="_blank" rel="noopener">LoTW</a></li>
+      <li><a href="https://github.com/engenhariaspark/zululog" target="_blank" rel="noopener">ZuluLog</a></li>
+      <li><a href="https://www.engenhariaspark.com.br/" target="_blank" rel="noopener">Spark Engenharia</a></li>
+      <li><a href="mailto:pr8ep@hotmail.com">pr8ep@hotmail.com</a></li>
+    </ul>
+  </div>
+  <p class="rodape-fim">© PR8EP · Edimilson Pereira de Lucena · Bacabal, MA, Brasil</p>
 </footer>
 
 <script>
-  // Relógio UTC no visor
   (function () {
     var el = document.getElementById('utc');
     function tick() {
       var d = new Date();
-      el.textContent = 'UTC ' + String(d.getUTCHours()).padStart(2, '0') + ':' + String(d.getUTCMinutes()).padStart(2, '0');
+      el.textContent = String(d.getUTCHours()).padStart(2, '0') + ':' + String(d.getUTCMinutes()).padStart(2, '0') + ' UTC';
     }
     tick();
     setInterval(tick, 15000);
